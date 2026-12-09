@@ -2,21 +2,39 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
-<title>Nuestro Juego 💘</title>
-<meta name="theme-color" content="#1a1240">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>Nuestro Juego 💘 Edición Arcade</title>
+<meta name="theme-color" content="#0b0628">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="description" content="Un juego arcade para dos, cada uno desde su cel 💘">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="css/style.css?v=2.0">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💘</text></svg>">
 </head>
 <body>
-<div class="sky"><div class="stars s1"></div><div class="stars s2"></div><div class="cloud c1"></div><div class="cloud c2"></div><div class="cloud c3"></div></div>
-<div id="top"></div>
-<main id="app"><p class="center">Cargando… 💫</p></main>
+<canvas id="sky"></canvas>
+<div id="wrap"><header id="top"></header><main id="app"></main></div>
+<canvas id="fxl"></canvas>
+<div id="bubbles"></div>
+<div id="emobar" hidden></div>
+<div id="wipe"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<div id="overlay" hidden></div>
 <div id="toast"></div>
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-<script src="game.js"></script>
+<div id="boot"><div class="bl"><div class="logo-b">NUESTRO<br>JUEGO 💘</div><div class="lbar"><div class="fill"></div></div><div class="pct">0%</div><div class="tiny">Cargando corazones, almohadas y stands…</div></div></div>
+<noscript>Este juego necesita JavaScript 🙏</noscript>
+<script src="js/vendor/supabase-2.120.0.min.js"></script>
+<script src="js/content.js?v=2.0"></script>
+<script src="js/sprites.js?v=2.0"></script>
+<script src="js/audio.js?v=2.0"></script>
+<script src="js/fx.js?v=2.0"></script>
+<script src="js/net.js?v=2.0"></script>
+<script src="js/logic.js?v=2.0"></script>
+<script src="js/game.js?v=2.0"></script>
+<script src="js/ui.js?v=2.0"></script>
+<script src="js/main.js?v=2.0"></script>
 </body>
 </html>

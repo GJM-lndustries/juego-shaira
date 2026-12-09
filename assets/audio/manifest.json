@@ -1,0 +1,44 @@
+{
+ "formats": [
+  "ogg",
+  "mp3"
+ ],
+ "music": {
+  "menu": {
+   "f": "menu",
+   "loop": 34.286
+  },
+  "carrera": {
+   "f": "carrera",
+   "loop": 25.6
+  },
+  "batalla": {
+   "f": "batalla",
+   "loop": 27.429
+  },
+  "final": {
+   "f": "final",
+   "loop": 22.857
+  },
+  "victoria": {
+   "f": "victoria",
+   "loop": 0
+  }
+ },
+ "alias": {
+  "quiz": "menu",
+  "romance": "menu"
+ },
+ "sfx": {
+  "corazon": "sfx_corazon",
+  "dorado": "sfx_corazon_dorado",
+  "golpe": "sfx_golpe",
+  "lanzar": "sfx_lanzar",
+  "click": "sfx_click",
+  "correcto": "sfx_correcta",
+  "incorrecto": "sfx_incorrecta",
+  "nivel": "sfx_subir_nivel",
+  "cuenta": "sfx_cuenta_regresiva",
+  "ya": "sfx_cuenta_regresiva_go"
+ }
+}
